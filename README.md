@@ -62,4 +62,4 @@ One line description.
 
 ## 📫 Get in touch
 
-[LinkedIn](https://linkedin.com/in/YOUR-HANDLE) · [Email](mailto:you@example.com)
+[LinkedIn](https://www.linkedin.com/in/heba-hussein-aa260b135/)
