@@ -1,8 +1,7 @@
 
-## Hello, it's Heba 
+## Hello, it's Heba 👋
 
-![I’m a Software Engineer, Data Scientist and Physicist](https://readme-typing-svg.demolab.com/?lines=I%27m+a+Software+Engineer;I%27m+a+Data+Scientist;I%27m+a+Physicist&size=28&width=500&height=60&pause=1000&color=2F81F7)
-<!-- 
+![I’m a Software Engineer, Data Scientist and Physicist](./typing.svg)<!-- 
 ## 📂 Projects
 
 <table>
