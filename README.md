@@ -1,8 +1,8 @@
 
 ## Hello, it's Heba 👋
 
-![I’m a Software Engineer, Data Scientist and Physicist](./typing.svg)<!-- 
-## 📂 Projects
+![I’m a Software Engineer, Data Scientist and Physicist](./typing.svg)
+<!-- ## 📂 Projects
 
 <table>
 <tr>
@@ -40,7 +40,7 @@ One line description.
 
 </td>
 </tr>
-</table> -->
+</table>  -->
 
 ## 🛠️ Tools I use
 
