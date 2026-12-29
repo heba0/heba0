@@ -2,46 +2,6 @@
 ## Hello, it's Heba 👋
 
 ![I’m a Software Engineer, Data Scientist and Physicist](./typing.svg)
-<!-- ## 📂 Projects
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### 📊 Data Science
-
-**[Project one](https://github.com/USERNAME/REPO)**<br>
-One line on the problem and result.
-
-**[Project two](https://github.com/USERNAME/REPO)**<br>
-One line description.
-
-</td>
-<td width="33%" valign="top">
-
-### 🤖 Robotics
-
-**[Project one](https://github.com/USERNAME/REPO)**<br>
-One line on the problem and result.
-
-**[Project two](https://github.com/USERNAME/REPO)**<br>
-One line description.
-
-</td>
-<td width="33%" valign="top">
-
-### 💻 Software Engineering
-
-**[Project one](https://github.com/USERNAME/REPO)**<br>
-One line on the problem and result.
-
-**[Project two](https://github.com/USERNAME/REPO)**<br>
-One line description.
-
-</td>
-</tr>
-</table>  -->
-
 ## 🛠️ Tools I use
 
 **Languages**
@@ -50,7 +10,7 @@ One line description.
 
 **Frameworks, ML and APIs**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white) ![REST API](https://img.shields.io/badge/REST%20API-555555?style=flat)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white) ![ROS 2](https://img.shields.io/badge/ROS%202-22314E?style=flat&logo=ros&logoColor=white) ![REST API](https://img.shields.io/badge/REST%20API-555555?style=flat)1
 
 **Cloud and DevOps**
 
@@ -60,6 +20,8 @@ One line description.
 
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat&logo=googlebigquery&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat&logo=opensearch&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
 
-## 📫 Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/heba-hussein-aa260b135/)
+ 
+<h3 align="center">Get in touch&nbsp; <a href="https://www.linkedin.com/in/heba-hussein-aa260b135/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="22" align="center"></a></h3>
+
+
